@@ -1,0 +1,45 @@
+describe('19 - Fluxo E2E Completo - Formulários', () => {
+  beforeEach(() => {
+    cy.visit('https://playground-for-qa.vercel.app/playground')
+  })
+
+  it('deve preencher cadastro no fluxo E2E', () => {
+    cy.get('[data-testid="section-e2e"]').scrollIntoView()
+    cy.wait(500)
+    cy.get('[data-testid="step-register"]').click()
+    cy.get('[data-testid="e2e-register-name"]').clear().type('Usuário Teste')
+    cy.get('[data-testid="e2e-register-email"]').clear().type('usuario@teste.com')
+    cy.get('[data-testid="e2e-register-password"]').clear().type('Senha@123')
+    cy.get('[data-testid="e2e-register-confirm"]').clear().type('Senha@123')
+    cy.get('[data-testid="e2e-register-terms"]').check()
+    cy.get('[data-testid="e2e-register-submit"]').click()
+    cy.wait(1000)
+    cy.get('[data-testid="current-step"]').should('be.visible')
+  })
+
+  it('deve preencher login no fluxo E2E', () => {
+    cy.get('[data-testid="section-e2e"]').scrollIntoView()
+    cy.wait(500)
+    cy.get('[data-testid="step-register"]').click()
+    cy.get('[data-testid="e2e-register-name"]').clear().type('Usuário Teste')
+    cy.get('[data-testid="e2e-register-email"]').clear().type('usuario@teste.com')
+    cy.get('[data-testid="e2e-register-password"]').clear().type('Senha@123')
+    cy.get('[data-testid="e2e-register-confirm"]').clear().type('Senha@123')
+    cy.get('[data-testid="e2e-register-terms"]').check()
+    cy.get('[data-testid="e2e-register-submit"]').click()
+    cy.wait(1000)
+    cy.get('[data-testid="login-email"]').clear().type('usuario@teste.com')
+    cy.get('[data-testid="login-password"]').clear().type('Senha@123')
+    cy.get('[data-testid="login-button"]').click()
+    cy.wait(1000)
+    cy.get('[data-testid="current-step"]').should('be.visible')
+  })
+
+  it('deve resetar fluxo E2E', () => {
+    cy.get('[data-testid="section-e2e"]').scrollIntoView()
+    cy.wait(500)
+    cy.get('[data-testid="reset-e2e"]').click()
+    cy.wait(500)
+    cy.get('[data-testid="current-step"]').should('be.visible')
+  })
+})

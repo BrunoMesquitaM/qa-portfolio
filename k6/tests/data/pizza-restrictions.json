@@ -1,0 +1,42 @@
+[
+  {
+    "maxCaloriesPerSlice": 500,
+    "mustBeVegetarian": false,
+    "excludedIngredients": ["pepperoni"],
+    "excludedTools": ["knife"],
+    "maxNumberOfToppings": 6,
+    "minNumberOfToppings": 2
+  },
+  {
+    "maxCaloriesPerSlice": 400,
+    "mustBeVegetarian": true,
+    "excludedIngredients": ["ham", "bacon"],
+    "excludedTools": [],
+    "maxNumberOfToppings": 8,
+    "minNumberOfToppings": 3
+  },
+  {
+    "maxCaloriesPerSlice": 600,
+    "mustBeVegetarian": false,
+    "excludedIngredients": [],
+    "excludedTools": ["fork"],
+    "maxNumberOfToppings": 10,
+    "minNumberOfToppings": 1
+  },
+  {
+    "maxCaloriesPerSlice": 300,
+    "mustBeVegetarian": true,
+    "excludedIngredients": ["mushrooms"],
+    "excludedTools": ["knife", "fork"],
+    "maxNumberOfToppings": 4,
+    "minNumberOfToppings": 2
+  },
+  {
+    "maxCaloriesPerSlice": 450,
+    "mustBeVegetarian": false,
+    "excludedIngredients": ["onions", "garlic"],
+    "excludedTools": [],
+    "maxNumberOfToppings": 7,
+    "minNumberOfToppings": 3
+  }
+]

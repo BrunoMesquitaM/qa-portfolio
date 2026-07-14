@@ -1,0 +1,13 @@
+{
+  "name": "playwright-playground",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for playground challenges",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}
